@@ -1,0 +1,73 @@
+{
+  "rows": 2000,
+  "columns": 8,
+  "column_names": [
+    "Student_ID",
+    "Study_Hours_Per_Day",
+    "Extracurricular_Hours_Per_Day",
+    "Sleep_Hours_Per_Day",
+    "Social_Hours_Per_Day",
+    "Physical_Activity_Hours_Per_Day",
+    "GPA",
+    "Stress_Level"
+  ],
+  "missing_values_by_column": {
+    "Student_ID": 0,
+    "Study_Hours_Per_Day": 0,
+    "Extracurricular_Hours_Per_Day": 0,
+    "Sleep_Hours_Per_Day": 0,
+    "Social_Hours_Per_Day": 0,
+    "Physical_Activity_Hours_Per_Day": 0,
+    "GPA": 0,
+    "Stress_Level": 0
+  },
+  "duplicate_rows": 0,
+  "duplicate_feature_rows_excluding_id_and_target": 0,
+  "student_id_used_as_feature": false,
+  "model_features": [
+    "Study_Hours_Per_Day",
+    "Extracurricular_Hours_Per_Day",
+    "Sleep_Hours_Per_Day",
+    "Social_Hours_Per_Day",
+    "Physical_Activity_Hours_Per_Day",
+    "GPA"
+  ],
+  "target_column": "Stress_Level",
+  "target_class_counts": {
+    "High": 1029,
+    "Moderate": 674,
+    "Low": 297
+  },
+  "observed_feature_ranges": {
+    "Study_Hours_Per_Day": {
+      "min": 5.0,
+      "max": 10.0
+    },
+    "Extracurricular_Hours_Per_Day": {
+      "min": 0.0,
+      "max": 4.0
+    },
+    "Sleep_Hours_Per_Day": {
+      "min": 5.0,
+      "max": 10.0
+    },
+    "Social_Hours_Per_Day": {
+      "min": 0.0,
+      "max": 6.0
+    },
+    "Physical_Activity_Hours_Per_Day": {
+      "min": 0.0,
+      "max": 13.0
+    },
+    "GPA": {
+      "min": 2.24,
+      "max": 4.0
+    }
+  },
+  "daily_time_sum_min": 23.999999999999996,
+  "daily_time_sum_max": 24.000000000000004,
+  "daily_time_sum_is_24_for_all_rows": true,
+  "target_generation_documented_in_dataset": false,
+  "target_label_methodology": "Not documented in the supplied CSV; do not infer a generation rule.",
+  "interpretation": "Tree models can achieve very high scores on this dataset. This may indicate highly separable or rule-derived labels. No independent external labelled validation data was supplied, so results must not be presented as real-world or clinical validity."
+}

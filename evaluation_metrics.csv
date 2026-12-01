@@ -1,0 +1,2 @@
+Model,Accuracy,Precision_Macro,Recall_Macro,F1_Macro,Evaluation_Set
+Decision Tree,1.0,1.0,1.0,1.0,Fixed stratified 20% holdout; model selected using training CV only
