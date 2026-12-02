@@ -1,0 +1,4 @@
+Model,CV_Accuracy_Mean,CV_Accuracy_Std,CV_Precision_Macro_Mean,CV_Recall_Macro_Mean,CV_F1_Macro_Mean,CV_F1_Macro_Std,Holdout_Accuracy,Holdout_Precision_Macro,Holdout_Recall_Macro,Holdout_F1_Macro
+Decision Tree,1.0,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0
+Random Forest,1.0,0.0,1.0,1.0,1.0,0.0,1.0,1.0,1.0,1.0
+Logistic Regression,0.8200000000000001,0.015258194519667104,0.8220517483809882,0.8198391865571735,0.8197955218321408,0.014573540223823385,0.8475,0.8436838624338625,0.8547551281191783,0.8483919846934986
